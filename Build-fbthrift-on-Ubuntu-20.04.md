@@ -69,6 +69,8 @@ cd
 
 ### fbthrift
 
+Test on [242b422](https://github.com/facebook/fbthrift/commit/242b422fa527407999df687de58332f8fde87e40)
+
 ```
 sudo apt install -y libbison-dev
 sudo apt install -y libfl-dev
@@ -82,6 +84,10 @@ mkdir _build && cd _build
 cmake ..
 make -j $(nproc)
 sudo make install
-which thrift1
 cd
 ```
+
+```
+which thrift1
+```
+
