@@ -78,7 +78,6 @@ sudo apt install -y libzstd-dev
 ```
 cd ~
 git clone https://github.com/facebook/fbthrift && cd fbthrift
-git checkout c18333c
 mkdir _build && cd _build
 cmake ..
 make -j $(nproc)
