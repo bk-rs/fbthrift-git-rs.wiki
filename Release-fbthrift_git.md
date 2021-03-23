@@ -11,29 +11,34 @@ git remote add facebook git@github.com:facebook/fbthrift.git
 
 ### New version
 
-Note the last commit id from https://github.com/facebook/fbthrift/tree/master/thrift/lib/rust , e.g. `876fb9a`
+Note the last commit id from https://github.com/facebook/fbthrift/tree/master/thrift/lib/rust , e.g. `c7fcc0e`
 
 ```
 cd fbthrift-git-rs
 git checkout master
 
 git fetch facebook
+git pull facebook master
+git push origin master
 
-git subtree split -P thrift/lib/rust -b rust-0.0.5
-git checkout rust-0.0.5
+git subtree split -P thrift/lib/rust -b rust-0.0.6
+git checkout rust-0.0.6
+
+cargo test
 
 sed -i 's/^name = "fbthrift"$/name = "fbthrift-git"/' Cargo.toml
-sed -i 's/^version = "0.0.1+unstable"$/version = "0.0.5+876fb9a"/' Cargo.toml
-sed -i '/^include = [.*]*/a description = "This is a -git package for fbthrift."\r\nlicense = "Apache-2.0 OR MIT"\r\nauthors = ["Facebook"]' Cargo.toml
+sed -i 's/^version = "0.0.1+unstable"$/version = "0.0.6+c7fcc0e"/' Cargo.toml
+sed -i '/^license = .*/a description = "This is a -git package for fbthrift."' Cargo.toml
 sed -i '/^publish = false$/d'  Cargo.toml
 
-git commit -a -m "Release 0.0.5+c18333c"
+git commit -a -m "Release 0.0.6+c7fcc0e"
 
 cargo publish --dry-run
 cargo publish
 rm -rf target
+rm -rf Cargo.lock
 
-git push origin rust-0.0.5
+git push origin rust-0.0.6
 
 git checkout master
 ```
