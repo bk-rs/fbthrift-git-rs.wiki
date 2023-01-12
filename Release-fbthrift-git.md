@@ -1,6 +1,6 @@
 ## Release fbthrift-git 0.0.7
 
-### init
+### Init
 
 ```
 git clone git@github.com:bk-rs/fbthrift-git-rs.git
