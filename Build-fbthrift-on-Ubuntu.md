@@ -1,6 +1,6 @@
-## Build fbthrift on Ubuntu 20.04
+## Build fbthrift on Ubuntu 22.04
 
-Test on [435d469](https://github.com/facebook/fbthrift/commit/435d4693960a372b0353649d18ebcf5748d95fb5)
+Test on [812585c](https://github.com/facebook/fbthrift/commit/812585cce2bbf0fda2cbe1cb0bc8ae4353bcf5e0)
 
 ```bash
 #!/usr/bin/env bash
@@ -45,6 +45,7 @@ cd
 
 sudo apt install -y libsodium-dev
 sudo apt install -y libgmock-dev
+sudo apt install -y libzstd-dev
 
 cd ~
 git clone https://github.com/facebookincubator/fizz && cd fizz/fizz
@@ -70,10 +71,10 @@ cd
 
 sudo apt install -y libbison-dev
 sudo apt install -y libfl-dev
-sudo apt install -y libzstd-dev
 
 cd ~
 git clone https://github.com/facebook/fbthrift && cd fbthrift
+git checkout 812585c
 mkdir _build && cd _build
 cmake ..
 make -j $(nproc)
