@@ -11,7 +11,7 @@ git remote add facebook git@github.com:facebook/fbthrift.git
 
 ### New version
 
-Note the last commit id `b377f46` from https://github.com/facebook/fbthrift/tree/master/thrift/lib/rust
+Note the last commit id `b377f46` from https://github.com/facebook/fbthrift/tree/main/thrift/lib/rust
 
 ```
 cd fbthrift-git-rs
