@@ -12,7 +12,7 @@ sudo apt --purge autoremove -y
 
 sudo apt install -y git
 
-# 1 GB RAM + 4 GB Swap required
+# 1 GB RAM + 4 GB Swap space required
 COMMENT
 
 set -ex
