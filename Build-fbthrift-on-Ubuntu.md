@@ -77,6 +77,16 @@ sudo make install
 cd
 
 
+### mvfst
+
+cd ~
+git clone https://github.com/facebook/mvfst.git && cd mvfst
+sed -i 's/^setup_folly/# setup_folly/' build_helper.sh
+sed -i 's/^setup_folly/# setup_fizz/' build_helper.sh
+sudo ./build_helper.sh -i /usr/local
+cd
+
+
 ### fbthrift
 
 sudo apt install -y libbison-dev
