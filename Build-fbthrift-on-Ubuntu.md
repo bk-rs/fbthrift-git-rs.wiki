@@ -1,9 +1,17 @@
 ## Build fbthrift on Ubuntu 22.04
 
-Test on [812585c](https://github.com/facebook/fbthrift/commit/812585cce2bbf0fda2cbe1cb0bc8ae4353bcf5e0)
+Test on [v2023.11.06.00](https://github.com/facebook/fbthrift/tree/v2023.11.06.00)
 
 ```bash
 #!/usr/bin/env bash
+
+<<'COMMENT'
+sudo apt update
+sudo apt upgrade -y
+sudo apt --purge autoremove -y
+
+sudo apt install -y git
+COMMENT
 
 set -ex
 
@@ -74,7 +82,7 @@ sudo apt install -y libfl-dev
 
 cd ~
 git clone https://github.com/facebook/fbthrift && cd fbthrift
-git checkout 812585c
+git checkout v2023.11.06.00
 mkdir _build && cd _build
 cmake ..
 make -j $(nproc)
