@@ -30,5 +30,7 @@ sudo apt install -y libssl-dev
 
 ./build/fbcode_builder/getdeps.py --allow-system-packages build fbthrift
 
-/tmp/fbcode_builder_getdeps-ZrootZfbthriftZbuildZfbcode_builder-root/installed/fbthrift/bin/thrift1
+ls /tmp/fbcode_builder_getdeps-ZrootZfbthriftZbuildZfbcode_builder-root/installed/fbthrift/bin/thrift1
+
+sudo ln -sf /tmp/fbcode_builder_getdeps-ZrootZfbthriftZbuildZfbcode_builder-root/installed/fbthrift/bin/thrift1 /usr/local/bin/
 ```
