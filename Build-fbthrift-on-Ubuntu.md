@@ -1,6 +1,6 @@
 ## Build fbthrift on Ubuntu 22.04
 
-Test on [v2023.11.06.00](https://github.com/facebook/fbthrift/tree/v2023.11.06.00)
+Test on [v2023.11.27.00](https://github.com/facebook/fbthrift/tree/v2023.11.06.00)
 
 ```bash
 #!/usr/bin/env bash
@@ -94,7 +94,7 @@ sudo apt install -y libfl-dev
 
 cd ~
 git clone https://github.com/facebook/fbthrift && cd fbthrift
-git checkout v2023.11.06.00
+git checkout v2023.11.27.00
 mkdir _build && cd _build
 cmake ..
 make -j $(nproc)
@@ -103,4 +103,20 @@ cd
 
 which thrift1
 
+
+
+
+
+### fbthrift
+
+cd ~
+git clone https://github.com/facebook/fbthrift && cd fbthrift
+git checkout v2023.11.27.00
+
+./build/fbcode_builder/getdeps.py install-system-deps --recursive fbthrift
+
+sudo apt install -y build-essential
+sudo apt install -y libssl-dev
+
+./build/fbcode_builder/getdeps.py --allow-system-packages build fbthrift
 ```
