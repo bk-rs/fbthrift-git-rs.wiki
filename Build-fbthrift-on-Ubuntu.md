@@ -13,7 +13,7 @@ sudo apt --purge autoremove -y
 sudo apt install -y git
 
 # 1 GB RAM + 4 GB Swap space required
-# Recommend 4 CPU Cores + 8 GB RAM
+# Recommend 4 CPU Cores + 8 GB RAM, takes about 33 minutes
 COMMENT
 
 set -ex
