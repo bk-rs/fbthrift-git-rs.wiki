@@ -32,5 +32,9 @@ sudo apt install -y libssl-dev
 
 ls /tmp/fbcode_builder_getdeps-ZrootZfbthriftZbuildZfbcode_builder-root/installed/fbthrift/bin/thrift1
 
-sudo ln -sf /tmp/fbcode_builder_getdeps-ZrootZfbthriftZbuildZfbcode_builder-root/installed/fbthrift/bin/thrift1 /usr/local/bin/
+sudo vim /usr/local/bin/thrift1
+#!/usr/bin/env bash
+/tmp/fbcode_builder_getdeps-ZrootZfbthriftZbuildZfbcode_builder-root/installed/fbthrift/bin/thrift1 -I ~/fbthrift $@
+
+sudo chmod +x /usr/local/bin/thrift1
 ```
